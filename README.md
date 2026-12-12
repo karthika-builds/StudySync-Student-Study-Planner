@@ -4,7 +4,7 @@
 
 StudySync is a full-stack web application designed to help students organize their academic activities, manage study schedules, track learning progress, and improve productivity through a centralized study management platform.
 
-🌐 **Live Demo:** (https://studysync-jhzm.onrender.com)
+🌐 **Live Demo:** https://studysync-jhzm.onrender.com
 ---
 ![React](https://img.shields.io/badge/React-2026-blue?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-Build-purple?logo=vite)
